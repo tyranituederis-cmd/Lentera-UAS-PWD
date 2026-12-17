@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tentang — TECHMIND LENTERA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-lentera.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.php" class="brand">
+        <img src="assets/img/logo-lentera.svg" alt="Logo TECHMIND LENTERA">
+        <span>
+          <span class="brand-title">TECHMIND</span>
+          <span class="brand-sub">LENTERA • Web Dasar</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" onclick="toggleMenu()">☰ Menu</button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <a href="index.php" class="nav-link">Beranda</a>
+        <a href="materi.php" class="nav-link">Materi</a>
+        <a href="kuis.php" class="nav-link">Kuis</a>
+        <a href="tentang.html" class="nav-link active">Tentang</a>
+        <a href="panduan.html" class="nav-link">Panduan</a>
+        <div class="nav-actions">
+          <a href="login.html" class="btn btn-sm btn-yellow">Login</a>
+          <a href="register.html" class="btn btn-sm btn-primary">Daftar</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card bg-lavender mb-2">
+      <span class="hero-badge">HALAMAN HTML STATIS (tentang.html)</span>
+      <h1>Tentang TECHMIND — LENTERA</h1>
+      <p>
+        <strong>LENTERA</strong> merupakan kependekan dari <em>Literasi, Eksplorasi, dan Teknologi Rekayasa</em>.
+        Proyek ini dirancang sebagai aplikasi web edukasi interaktif untuk membantu mahasiswa dan pelajar
+        memahami fondasi pemrograman web secara bertahap.
+      </p>
+    </section>
+
+    <div class="grid grid-3 mb-2">
+      <article class="card bg-mint">
+        <h3>📖 Literasi</h3>
+        <p class="mb-1">Memahami konsep inti HTML, CSS, JavaScript, PHP, dan MySQL dengan bahasa Indonesia yang ringan.</p>
+      </article>
+      <article class="card bg-sky">
+        <h3>🧭 Eksplorasi</h3>
+        <p class="mb-1">Mencoba langsung contoh kode, filter pencarian, penyimpanan bookmark, dan evaluasi kuis interaktif.</p>
+      </article>
+      <article class="card bg-peach">
+        <h3>🛠️ Teknologi Rekayasa</h3>
+        <p class="mb-1">Menghubungkan tampilan antarmuka frontend ke logika backend PHP dan penyimpanan database MySQL.</p>
+      </article>
+    </div>
+
+    <section class="card">
+      <h2>Ringkasan Materi Dasar yang Digunakan</h2>
+      <p class="text-muted">Semua fitur dalam aplikasi ini memakai teknik dasar yang biasa dipelajari di kelas web pemula:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Teknologi</th>
+              <th>File Contoh di Proyek</th>
+              <th>Konsep Dasar yang Dipakai</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>HTML5</strong></td>
+              <td><code>tentang.html</code>, <code>panduan.html</code>, <code>login.html</code>, <code>register.html</code></td>
+              <td>Semantic tag (header, nav, main, footer), form POST, tabel, list, heading, details/summary</td>
+            </tr>
+            <tr>
+              <td><strong>CSS Murni</strong></td>
+              <td><code>assets/css/style.css</code></td>
+              <td>Box model, warna pastel pixel-art, border &amp; shadow, Flexbox, CSS Grid, media query responsif</td>
+            </tr>
+            <tr>
+              <td><strong>JavaScript Dasar</strong></td>
+              <td><code>assets/js/script.js</code></td>
+              <td>Variabel, fungsi, if/else, loop for, getElementById, validasi form, live search, DOM event</td>
+            </tr>
+            <tr>
+              <td><strong>PHP Prosedural</strong></td>
+              <td><code>index.php</code>, <code>materi.php</code>, <code>kuis.php</code>, <code>proses_login.php</code></td>
+              <td>Include file, variabel $, array, perulangan while/foreach, $_GET, $_POST, $_SESSION, mysqli</td>
+            </tr>
+            <tr>
+              <td><strong>MySQL</strong></td>
+              <td><code>database/techmind_lentera.sql</code></td>
+              <td>6 tabel berelasi (users, categories, lessons, bookmarks, user_progress, quiz_results), JOIN, COUNT</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>TECHMIND — LENTERA</strong><br>
+        <span>Literasi, Eksplorasi, dan Teknologi Rekayasa • Versi Dasar HTML + PHP</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.php">Beranda</a>
+        <a href="materi.php">Materi</a>
+        <a href="kuis.php">Kuis</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="panduan.html">Panduan</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

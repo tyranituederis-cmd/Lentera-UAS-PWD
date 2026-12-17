@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panduan — TECHMIND LENTERA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-lentera.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.php" class="brand">
+        <img src="assets/img/logo-lentera.svg" alt="Logo TECHMIND LENTERA">
+        <span>
+          <span class="brand-title">TECHMIND</span>
+          <span class="brand-sub">LENTERA • Web Dasar</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" onclick="toggleMenu()">☰ Menu</button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <a href="index.php" class="nav-link">Beranda</a>
+        <a href="materi.php" class="nav-link">Materi</a>
+        <a href="kuis.php" class="nav-link">Kuis</a>
+        <a href="tentang.html" class="nav-link">Tentang</a>
+        <a href="panduan.html" class="nav-link active">Panduan</a>
+        <div class="nav-actions">
+          <a href="login.html" class="btn btn-sm btn-yellow">Login</a>
+          <a href="register.html" class="btn btn-sm btn-primary">Daftar</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card bg-sky mb-2">
+      <span class="hero-badge">HALAMAN HTML STATIS (panduan.html)</span>
+      <h1>Panduan Penggunaan &amp; Instalasi XAMPP</h1>
+      <p class="mb-1">Ikuti langkah berurutan di bawah ini agar website <strong>TECHMIND — LENTERA</strong> berjalan lancar di komputer lokal.</p>
+    </section>
+
+    <section class="card mb-2">
+      <h2>Langkah Menjalankan di XAMPP</h2>
+      <ol>
+        <li>Ekstrak folder <code>TECHMIND</code> ke dalam folder <code>C:\xampp\htdocs\</code> sehingga susunannya menjadi <code>C:\xampp\htdocs\TECHMIND\index.php</code> (bukan dobel).</li>
+        <li>Buka <strong>XAMPP Control Panel</strong>, lalu klik <strong>Start</strong> pada baris <strong>Apache</strong> dan <strong>MySQL</strong>.</li>
+        <li>Buka browser dan akses <code>http://localhost/phpmyadmin</code>.</li>
+        <li>Klik tab <strong>Import</strong>, pilih file <code>database/techmind_lentera.sql</code>, lalu klik tombol <strong>Import / Go</strong>.</li>
+        <li>Buka alamat <code>http://localhost/TECHMIND/</code> di browser.</li>
+        <li>Untuk mencoba fitur bookmark, progres, dan riwayat kuis, login menggunakan akun demo: <code>demo</code> / <code>lentera123</code>.</li>
+      </ol>
+    </section>
+
+    <section class="card mb-2">
+      <h2>Glosarium Web Dasar</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Istilah</th>
+              <th>Arti Singkat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>HTML (.html)</strong></td>
+              <td>Kerangka isi halaman web (judul, paragraf, tabel, tombol, formulir).</td>
+            </tr>
+            <tr>
+              <td><strong>CSS (.css)</strong></td>
+              <td>Pengatur tampilan visual seperti warna, font, jarak, dan tata letak responsif.</td>
+            </tr>
+            <tr>
+              <td><strong>JavaScript (.js)</strong></td>
+              <td>Bahasa yang berjalan di browser untuk interaksi seperti validasi form dan pencarian cepat.</td>
+            </tr>
+            <tr>
+              <td><strong>PHP (.php)</strong></td>
+              <td>Bahasa server yang bisa digabung dengan HTML untuk mengolah form, sesi login, dan membaca database.</td>
+            </tr>
+            <tr>
+              <td><strong>MySQL / phpMyAdmin</strong></td>
+              <td>Tempat menyimpan data (user, materi, bookmark, progres, skor kuis) dalam bentuk tabel.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Pertanyaan Umum (FAQ)</h2>
+      <details>
+        <summary>Kenapa tidak semua file berekstensi .html?</summary>
+        <p>File <code>.html</code> hanya bisa menampilkan isi statis. Halaman yang mengambil data dari MySQL (seperti daftar materi dan profil user) wajib memakai ekstensi <code>.php</code> agar diproses server Apache terlebih dahulu.</p>
+      </details>
+      <details>
+        <summary>Bagaimana cara kerja login.html ke proses_login.php?</summary>
+        <p>Tag <code>&lt;form action="proses_login.php" method="POST"&gt;</code> mengirim data username dan password dari halaman HTML murni ke script PHP untuk dicocokkan dengan tabel <code>users</code>.</p>
+      </details>
+      <details>
+        <summary>Apakah website ini tetap jalan tanpa koneksi internet?</summary>
+        <p>Ya! Semua style CSS, script JS, ikon SVG, dan database disimpan lokal di dalam folder proyek sehingga 100% bisa dijalankan secara offline lewat XAMPP.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>TECHMIND — LENTERA</strong><br>
+        <span>Literasi, Eksplorasi, dan Teknologi Rekayasa • Versi Dasar HTML + PHP</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.php">Beranda</a>
+        <a href="materi.php">Materi</a>
+        <a href="kuis.php">Kuis</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="panduan.html">Panduan</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

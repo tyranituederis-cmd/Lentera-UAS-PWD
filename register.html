@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Akun — TECHMIND LENTERA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-lentera.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.php" class="brand">
+        <img src="assets/img/logo-lentera.svg" alt="Logo TECHMIND LENTERA">
+        <span>
+          <span class="brand-title">TECHMIND</span>
+          <span class="brand-sub">LENTERA • Web Dasar</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" onclick="toggleMenu()">☰ Menu</button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <a href="index.php" class="nav-link">Beranda</a>
+        <a href="materi.php" class="nav-link">Materi</a>
+        <a href="kuis.php" class="nav-link">Kuis</a>
+        <a href="tentang.html" class="nav-link">Tentang</a>
+        <a href="panduan.html" class="nav-link">Panduan</a>
+        <div class="nav-actions">
+          <a href="login.html" class="btn btn-sm btn-yellow">Login</a>
+          <a href="register.html" class="btn btn-sm btn-primary">Daftar</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card form-box">
+      <div class="text-center mb-2">
+        <h1>Daftar Akun Baru</h1>
+        <p class="text-muted">Form HTML murni (<code>register.html</code>) dengan validasi JavaScript dasar lalu disimpan ke MySQL lewat <code>proses_register.php</code>.</p>
+      </div>
+
+      <div id="pesan-status" style="display: none;"></div>
+      <div id="pesan-js" style="display: none;"></div>
+
+      <form action="proses_register.php" method="POST" onsubmit="return validasiRegister();">
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" name="nama" placeholder="contoh: Budi Santoso" required>
+        </div>
+
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="minimal 3 karakter" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="contoh: budi@mail.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="password" name="password" placeholder="minimal 6 karakter" required>
+            <button type="button" class="btn btn-sm btn-yellow" id="btnPass1" onclick="togglePassword('password', 'btnPass1')">Lihat</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="konfirmasi_password">Konfirmasi Password</label>
+          <input type="password" id="konfirmasi_password" name="konfirmasi_password" placeholder="Ulangi password" required>
+        </div>
+
+        <button type="submit" class="btn btn-mint" style="width: 100%;">Buat Akun</button>
+      </form>
+
+      <p class="text-center mt-2 mb-1">Sudah punya akun? <a href="login.html"><strong>Login di sini</strong></a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>TECHMIND — LENTERA</strong><br>
+        <span>Literasi, Eksplorasi, dan Teknologi Rekayasa • Versi Dasar HTML + PHP</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.php">Beranda</a>
+        <a href="materi.php">Materi</a>
+        <a href="kuis.php">Kuis</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="panduan.html">Panduan</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

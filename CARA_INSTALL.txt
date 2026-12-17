@@ -1,0 +1,47 @@
+========================================================
+TECHMIND — LENTERA (Versi Dasar: HTML + CSS + JS + PHP)
+========================================================
+
+Folder ini berisi gabungan file HTML murni dan file PHP
+yang memakai konsep dasar HTML5, CSS murni, JavaScript
+dasar, PHP prosedural (mysqli), dan database MySQL.
+
+LANGKAH INSTALASI DI XAMPP:
+1. Ekstrak ZIP ini ke C:\xampp\htdocs\
+   Pastikan hasilnya: C:\xampp\htdocs\TECHMIND\index.php
+   (jangan sampai dobel: TECHMIND\TECHMIND\index.php).
+
+2. Buka XAMPP Control Panel, klik Start pada:
+   - Apache
+   - MySQL
+
+3. Buka http://localhost/phpmyadmin
+   - Jika database techmind_lentera lama masih ada dan struktur
+     kolomnya berbeda dengan versi ini, backup dulu bila perlu.
+   - Klik tab "Import" -> Choose File -> pilih:
+     C:\xampp\htdocs\TECHMIND\database\techmind_lentera.sql
+   - Klik tombol "Import" (atau "Go").
+   - Skrip SQL ini akan membuat ulang database techmind_lentera
+     beserta 6 tabel: users, categories, lessons, bookmarks,
+     user_progress, dan quiz_results.
+
+4. Buka di browser:
+   http://localhost/TECHMIND/
+
+AKUN DEMO LOGIN:
+- Username : demo
+- Email    : demo@techmind.local
+- Password : lentera123
+
+(Kamu juga bisa mendaftar akun baru lewat halaman Daftar / register.html)
+
+STRUKTUR CAMPURAN HTML & PHP:
+- File HTML murni: login.html, register.html, tentang.html, panduan.html
+- File PHP + HTML: index.php, materi.php, detail_materi.php, kuis.php,
+                   bookmark.php, profil.php
+- File proses PHP: koneksi.php, proses_login.php, proses_register.php,
+                   logout.php, aksi_bookmark.php, aksi_progress.php
+- Bagian include : includes/header.php, includes/footer.php
+- Aset lokal     : assets/css/style.css, assets/js/script.js,
+                   assets/img/logo-lentera.svg
+- Database SQL   : database/techmind_lentera.sql
